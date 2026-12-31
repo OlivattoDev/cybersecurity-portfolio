@@ -447,7 +447,7 @@ home-soc-lab-metasploitable2/
 
 ## 📑 Evidências completas
 
-Para o log bruto de todos os comandos e saídas validados durante o projeto, organizados por máquina (Kali, Wazuh Manager, Metasploitable2), veja [EVIDENCIAS-TERMINAL.md]().
+Para o log bruto de todos os comandos e saídas validados durante o projeto, organizados por máquina (Kali, Wazuh Manager, Metasploitable2), veja [EVIDENCIAS-TERMINAL.md](https://github.com/OlivattoDev/cybersecurity-portfolio/blob/main/lab-metasploitable2/EVIDENCIAS-TERMINAL.md).
 
 ## 📚 Referências oficiais
 
