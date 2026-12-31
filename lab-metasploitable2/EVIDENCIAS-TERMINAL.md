@@ -1,8 +1,6 @@
-# Untitled
-
 # 📋 Evidências de Terminal — Home SOC Lab #2 (Metasploitable2 + Wazuh)
 
-Este documento reúne os blocos de comando e saída **reais e validados** durante a execução do projeto, organizados por máquina. Serve como complemento ao [README principal](./README-metasploitable2.md).
+Este documento reúne os blocos de comando e saída **reais e validados** durante a execução do projeto, organizados por máquina. Serve como complemento ao [README principal](https://github.com/OlivattoDev/cybersecurity-portfolio/blob/main/lab-metasploitable2/README.md).
 
 > Apenas blocos que **funcionaram** (ou que documentam um erro relevante já explicado no README) estão aqui. Saída repetitiva de debug (ex: carregamento de centenas de decoders/regras do Wazuh) foi omitida por brevidade.
 > 
