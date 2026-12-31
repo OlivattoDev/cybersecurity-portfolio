@@ -554,40 +554,6 @@ Este projeto foi desenvolvido em um ambiente controlado de máquinas virtuais, c
 - A implementação demonstra um conceito funcional de resposta automatizada, mas **não deve ser considerada uma solução pronta para produção** sem testes adicionais, revisão de segurança e adaptação às políticas da organização
 - Em ambientes corporativos reais, também é necessário considerar falsos positivos, disponibilidade de contas, políticas de acesso, auditoria e procedimentos de recuperação
 
-## 📂 Estrutura do repositório
-
-```
-home-soc-lab-wazuh/
-│
-├── README.md
-│
-├── config/
-│   ├── local_rules.xml
-│   ├── local_decoder.xml
-│   ├── active-response-manager.xml
-│   └── ar.conf.example
-│
-├── scripts/
-│   ├── lock-account.cmd
-│   └── lock-account.ps1
-│
-├── screenshots/
-│   ├── 01-laboratory-architecture.png
-│   ├── 02-wazuh-agent-connected.png
-│   ├── 03-wazuh-custom-rule.png
-│   ├── 04-hydra-rdp-attack.png
-│   ├── 05-wazuh-brute-force-alert.png
-│   ├── 06-account-disabled.png
-│   ├── 07-active-response-log.png
-│   └── 08-account-reactivated.png
-│
-└── docs/
-    ├── architecture.md
-    ├── configuration.md
-    └── troubleshooting.md
-```
-
-> 
 > 
 
 ## 📚 Referências oficiais
