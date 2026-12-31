@@ -421,30 +421,6 @@ Ciclo **Detectar → Responder → Recuperar** fechado de ponta a ponta, de form
 - Metasploitable2 é uma distribuição propositalmente vulnerável, criada apenas para fins educacionais — nunca deve ser exposta a redes de produção ou à internet
 - A solução via `syslog` (sem agente completo) é adequada para este cenário de estudo, mas num ambiente corporativo real a ausência de agente completo reduz a visibilidade (sem monitoramento de integridade de arquivos, por exemplo)
 
-## 📂 Estrutura do repositório
-
-```
-home-soc-lab-metasploitable2/
-│
-├── README.md
-│
-├── config/
-│   ├── local_rules.xml
-│   └── ossec-active-response.xml
-│
-├── scripts/
-│   ├── toggle-ftp.sh                      (roda na Metasploitable2)
-│   └── toggle-ftp-metasploitable.sh       (roda no Wazuh Manager)
-│
-└── screenshots/
-    ├── 01-login-metasploitable2.png
-    ├── 02-ip-estatico-sucesso.png
-    ├── 03-ping-kali-metasploitable2.png
-    ├── 04-exploit-erro-lhost.png
-    ├── 05-exploit-sucesso-meterpreter.png
-    ├── 06-vsftpd-backdoor-root-shell.png
-```
-
 ## 📑 Evidências completas
 
 Para o log bruto de todos os comandos e saídas validados durante o projeto, organizados por máquina (Kali, Wazuh Manager, Metasploitable2), veja [EVIDENCIAS-TERMINAL.md](https://github.com/OlivattoDev/cybersecurity-portfolio/blob/main/lab-metasploitable2/EVIDENCIAS-TERMINAL.md).
